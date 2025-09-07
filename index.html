@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IEC College B.Tech Admission Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>IEC College B.Tech Admission Form</h2>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Details</legend>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required><br><br>
+
+      <label for="gender">Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male"> Male
+      <input type="radio" id="female" name="gender" value="Female"> Female
+      <input type="radio" id="other" name="gender" value="Other"> Other<br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact Details</legend>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required><br><br>
+
+      <label for="address">Address:</label><br>
+      <textarea id="address" name="address" rows="3" cols="40" required></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Details</legend>
+      <label for="board">12th Board:</label>
+      <input type="text" id="board" name="board" required><br><br>
+
+      <label for="percentage">12th Percentage:</label>
+      <input type="number" id="percentage" name="percentage" step="0.01" required><br><br>
+
+      <label for="jee">JEE Rank (if any):</label>
+      <input type="number" id="jee" name="jee"><br><br>
+
+      <label for="branch">Preferred Branch:</label>
+      <select id="branch" name="branch" required>
+        <option value="">--Select--</option>
+        <option value="CSE">Computer Science</option>
+        <option value="ECE">Electronics & Communication</option>
+        <option value="ME">Mechanical</option>
+        <option value="CE">Civil</option>
+        <option value="EE">Electrical</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Other Information</legend>
+      <label for="photo">Upload Photo:</label>
+      <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+      <label for="sign">Upload Signature:</label>
+      <input type="file" id="sign" name="sign" accept="image/*"><br><br>
+    </fieldset>
+
+    <p>
+      <input type="checkbox" id="declaration" name="declaration" required>
+      I hereby declare that the information provided is true to the best of my knowledge.
+    </p>
+
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Reset Form">
+  </form>
+</body>
+</html>
